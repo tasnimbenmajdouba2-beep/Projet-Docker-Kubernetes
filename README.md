@@ -43,8 +43,8 @@ Le deploiement local utilise Minikube.
 Disponibles dans `rapport/captures/`.
 
 ## Demonstration video
-- Video 1 : A ajouter
-- Video 2 : A ajouter
 
+- Video 1 : https://drive.google.com/file/d/1I9z5w6y4YmCfb0QSjcMFS7x4nyOLkPD7/view?usp=drive_link
+- Video 2 : https://drive.google.com/file/d/1KBciCDpboOhKuEQrAzJGNo6a6ZXaaUT_/view?usp=drive_link
 ## Securite
 Les fichiers contenant des informations sensibles ne sont pas inclus dans ce depot.
